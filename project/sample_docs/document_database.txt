@@ -1,0 +1,11 @@
+Database Management Systems
+
+Database systems provide structured storage and retrieval of large datasets. Relational databases organize data into tables with defined schemas and relationships. SQL (Structured Query Language) enables powerful querying and data manipulation capabilities.
+
+Normalization reduces data redundancy and improves data integrity. First normal form eliminates repeating groups. Second and third normal forms minimize anomalies during insert, update, and delete operations. Properly normalized schemas prevent inconsistencies and save storage space.
+
+Indexing strategies enhance query performance significantly. B-tree indexes provide fast lookups for exact matches. Hash indexes work well for equality comparisons. Database administrators must balance indexing benefits against the overhead of maintaining multiple indexes.
+
+Transactions ensure data consistency and reliability. ACID properties (Atomicity, Consistency, Isolation, Durability) guarantee that database operations complete correctly. Locks prevent conflicts when multiple users access data simultaneously. Rollback capabilities allow recovery from errors.
+
+Backup and recovery procedures protect against data loss. Regular backups create copies of the database for restoration if failures occur. Point-in-time recovery allows businesses to recover to specific moments. Disaster recovery plans prepare organizations for major system failures.
